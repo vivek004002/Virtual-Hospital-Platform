@@ -1,0 +1,262 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "apiero",
+  "dateExported": "2024-03-03T07:24:41.259Z",
+  "version": "1.1",
+  "folders": [
+    {
+      "_id": "53f696d1-c8b3-419b-b508-3194a1dc979a",
+      "name": "user",
+      "containerId": "",
+      "created": "2024-03-03T06:09:47.163Z",
+      "sortNum": 10000
+    },
+    {
+      "_id": "b9d64490-a1fb-43fb-8a4c-a10920312d1b",
+      "name": "patient",
+      "containerId": "",
+      "created": "2024-03-03T06:24:04.352Z",
+      "sortNum": 20000
+    }
+  ],
+  "requests": [
+    {
+      "_id": "1eff633e-39e7-4789-9f22-53458f5ea23c",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "53f696d1-c8b3-419b-b508-3194a1dc979a",
+      "name": "register",
+      "url": "localhost:4000/api/user/register",
+      "method": "POST",
+      "sortNum": 10000,
+      "created": "2024-03-03T06:09:54.275Z",
+      "modified": "2024-03-03T06:19:54.807Z",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\":\"Doctor2\",\n  \"email\":\"doctor2@gmail.com\",\n  \"phone\":9876543201,\n  \"address\":\"bhopal\",\n  \"dob\":\"18/07/1992\",\n  \"gender\":\"male\",\n  \"qualification\":\"mbbs\",\n  \"password\":\"doctor2\",\n  \"type\":\"doctor\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "d8b1415c-cb98-4210-93f7-399ae2ae95ee",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "53f696d1-c8b3-419b-b508-3194a1dc979a",
+      "name": "ger user",
+      "url": "localhost:4000/api/user/me",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2024-03-03T06:20:03.546Z",
+      "modified": "2024-03-03T06:23:22.181Z",
+      "headers": [
+        {
+          "name": "token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZTQxNWU5OWU3OGM5NmFkYmU3MGYwNiIsImlhdCI6MTcwOTQ0Njk3OCwiZXhwIjoxNzA5NTMzMzc4fQ.j6Mx3M1in9T7ccnOb3hOivb9tH7PL3ebKhnAz0Wxl-0",
+          "isDisabled": true
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "4c9d482a-a840-417a-b329-2ed4bd2d8f74",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "53f696d1-c8b3-419b-b508-3194a1dc979a",
+      "name": "login",
+      "url": "localhost:4000/api/user/login",
+      "method": "POST",
+      "sortNum": 30000,
+      "created": "2024-03-03T06:20:18.642Z",
+      "modified": "2024-03-03T06:37:43.651Z",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\":\"manager1@gmail.com\",\n  \"password\":\"manager1\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "89f6d8ce-8fe5-4554-8e02-9046fe695574",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "53f696d1-c8b3-419b-b508-3194a1dc979a",
+      "name": "logout",
+      "url": "localhost:4000/api/user/logout",
+      "method": "GET",
+      "sortNum": 40000,
+      "created": "2024-03-03T06:20:24.733Z",
+      "modified": "2024-03-03T06:23:47.119Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "b74ff94b-559b-47b7-8f5b-084c4d6d72d1",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "b9d64490-a1fb-43fb-8a4c-a10920312d1b",
+      "name": "register",
+      "url": "localhost:4000/api/patient/register",
+      "method": "POST",
+      "sortNum": 50000,
+      "created": "2024-03-03T06:30:37.708Z",
+      "modified": "2024-03-03T06:39:38.508Z",
+      "headers": [
+        {
+          "name": "token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZTQxNWU5OWU3OGM5NmFkYmU3MGYwNiIsImlhdCI6MTcwOTQ0Nzg2MywiZXhwIjoxNzA5NTM0MjYzfQ.peCEMipvJAiqwMZnqMfFx5Y-aTNu5NHC7dIW9c5geyc"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\":\"patient2\",\n    \"email\":\"patient2@gmail.com\",\n    \"phone\":1234567891,\n    \"age\":24,\n    \"address\":\"narela\",\n    \"city\":\"Indore\",\n    \"state\":\"MP\",\n    \"gender\":\"male\",\n    \"opd\":\"no\",\n    \"medicalHistory\":\"all fine\",\n    \"drugHistory\":\"no\",\n    \"anydrugHistory\":\"no\",\n    \"anyallergy\":\"no\",\n    \"allergyHistory\":\"no\",\n    \"anysurgery\":\"yes\",\n    \"surgeryHistory\":\"knee surgery\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "ae66a3fe-fd77-4052-afdb-9e990bbd49fc",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "b9d64490-a1fb-43fb-8a4c-a10920312d1b",
+      "name": "appoint",
+      "url": "localhost:4000/api/patient/appointment",
+      "method": "POST",
+      "sortNum": 60000,
+      "created": "2024-03-03T06:39:49.684Z",
+      "modified": "2024-03-03T06:44:41.786Z",
+      "headers": [
+        {
+          "name": "token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZTQxNWU5OWU3OGM5NmFkYmU3MGYwNiIsImlhdCI6MTcwOTQ0Nzg2MywiZXhwIjoxNzA5NTM0MjYzfQ.peCEMipvJAiqwMZnqMfFx5Y-aTNu5NHC7dIW9c5geyc"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\":\"patient2\",\n  \"phone\":1234567891,\n  \"age\":24,\n  \"problemCategory\":\"ortho\",\n  \"problemDuration\":\"1month\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "0304a8d2-b623-4a56-9d20-680fbbaf165b",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "b9d64490-a1fb-43fb-8a4c-a10920312d1b",
+      "name": "getregisteredpatient",
+      "url": "localhost:4000/api/patient/register",
+      "method": "GET",
+      "sortNum": 70000,
+      "created": "2024-03-03T06:45:00.813Z",
+      "modified": "2024-03-03T06:45:54.124Z",
+      "headers": [
+        {
+          "name": "token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZTQxNWU5OWU3OGM5NmFkYmU3MGYwNiIsImlhdCI6MTcwOTQ0Nzg2MywiZXhwIjoxNzA5NTM0MjYzfQ.peCEMipvJAiqwMZnqMfFx5Y-aTNu5NHC7dIW9c5geyc"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "1812186d-e063-47f0-aac7-a363df316099",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "b9d64490-a1fb-43fb-8a4c-a10920312d1b",
+      "name": "getappointedpatient",
+      "url": "localhost:4000/api/patient/appointment",
+      "method": "GET",
+      "sortNum": 80000,
+      "created": "2024-03-03T06:45:15.276Z",
+      "modified": "2024-03-03T06:45:32.926Z",
+      "headers": [
+        {
+          "name": "token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZTQxNWU5OWU3OGM5NmFkYmU3MGYwNiIsImlhdCI6MTcwOTQ0Nzg2MywiZXhwIjoxNzA5NTM0MjYzfQ.peCEMipvJAiqwMZnqMfFx5Y-aTNu5NHC7dIW9c5geyc"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "3ccd4066-3d2e-4738-a279-2dba7a7d6e4b",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "b9d64490-a1fb-43fb-8a4c-a10920312d1b",
+      "name": "todayappointed",
+      "url": "localhost:4000/api/patient/appointment/today",
+      "method": "GET",
+      "sortNum": 90000,
+      "created": "2024-03-03T06:46:30.517Z",
+      "modified": "2024-03-03T06:46:53.538Z",
+      "headers": [
+        {
+          "name": "token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1ZTQxNWU5OWU3OGM5NmFkYmU3MGYwNiIsImlhdCI6MTcwOTQ0Nzg2MywiZXhwIjoxNzA5NTM0MjYzfQ.peCEMipvJAiqwMZnqMfFx5Y-aTNu5NHC7dIW9c5geyc"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "20a36e6e-850a-4865-b345-db7729f689f6",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "b9d64490-a1fb-43fb-8a4c-a10920312d1b",
+      "name": "appointedpatientdetail",
+      "url": "localhost:4000/api/patient/appointed/65e41bf447c1330dc3f717fd",
+      "method": "GET",
+      "sortNum": 93750,
+      "created": "2024-03-03T06:59:21.205Z",
+      "modified": "2024-03-03T07:00:24.539Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ba8e5ac8-04d6-4651-a708-2b9aa5a4f5cc",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "b9d64490-a1fb-43fb-8a4c-a10920312d1b",
+      "name": "getAppointedPateintFulldetail",
+      "url": "localhost:4000/api/patient/patientdetail/65e41bf447c1330dc3f717fd",
+      "method": "GET",
+      "sortNum": 97500,
+      "created": "2024-03-03T07:03:36.940Z",
+      "modified": "2024-03-03T07:09:19.594Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "7c6568a1-deb4-49f0-accb-eed74133beed",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "b9d64490-a1fb-43fb-8a4c-a10920312d1b",
+      "name": "getpatientdetail",
+      "url": "localhost:4000/api/patient/registereddetail/65e41b2a47c1330dc3f717f7",
+      "method": "GET",
+      "sortNum": 120000,
+      "created": "2024-03-03T07:10:58.481Z",
+      "modified": "2024-03-03T07:11:49.422Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "8d290c45-1a90-4d29-856f-5f037d47827f",
+      "colId": "76522410-c2c1-41d1-acbc-a3f904b5a0d4",
+      "containerId": "b9d64490-a1fb-43fb-8a4c-a10920312d1b",
+      "name": "search",
+      "url": "localhost:4000/api/patient/search",
+      "method": "PUT",
+      "sortNum": 130000,
+      "created": "2024-03-03T07:12:49.590Z",
+      "modified": "2024-03-03T07:15:24.100Z",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"phone\":1234567890\n}",
+        "form": []
+      },
+      "tests": []
+    }
+  ]
+}
